@@ -62,14 +62,14 @@ acme-app-fat.jar
 
 ## Where to get jar-loader.jar
 
-You can download version 1.1.4 [jar-loader.jar](https://xlogistx.io/apps/jar-loader.jar)
+You can download version 1.1.5 [jar-loader.jar](https://xlogistx.io/apps/jar-loader.jar)
 <br />
 
 File info:
 ```json
 {
   "filename": "jar-loader.jar",
-  "data-length": 3285584,
-  "sha-256": "1bda611ed65ae8b6ca04b18aa05fb165ef364cae18c1382a76c7ba807aca2f19"
+  "data-length": 3285595,
+  "sha-256": "8fb92e7c2113ac5ea58419c1c8e600cb731d40841cadafcb71a3ffafcdcd3548"
 }
 ```

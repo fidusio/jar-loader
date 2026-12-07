@@ -90,7 +90,8 @@ public class JarLoader {
             mainClass = execConfig.mainClass;
 
         print("Temp lib path: " + execConfig.tempDir.toUri().toURL());
-        print("Running: " + mainClass + " " + argsList);
+        if(JarUtil.DEBUG)
+            print("Running: " + mainClass + " " + argsList);
 
 
         try {
