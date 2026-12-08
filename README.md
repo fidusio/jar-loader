@@ -70,6 +70,6 @@ File info:
 {
   "filename": "jar-loader.jar",
   "data-length": 3285595,
-  "sha-256": "8fb92e7c2113ac5ea58419c1c8e600cb731d40841cadafcb71a3ffafcdcd3548"
+  "sha-256": "f181f13f1ed6b6f8f4f4e555b44c61d2ed5b0f8a2d4e67bd343b73474affc5e1"
 }
 ```
